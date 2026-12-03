@@ -386,3 +386,23 @@ span{
     margin-top: 20px;
     margin-bottom: 80px;
 }
+
+.section9{
+    margin: auto;
+    max-width: 1200px;
+    background-color: #EF6A62;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 130px;
+    padding-top: 40px;
+    padding-left: 40px;
+}
+
+.button7{
+    background-color: #FFCF3C;
+    padding: 15px 50px;
+    border-radius: 15px 35px 15px 35px;
+    border: none;
+    color: black;
+}

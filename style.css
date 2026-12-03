@@ -98,8 +98,51 @@ header{
     background-color: #F5F4FF;
     display: flex;
     justify-content: space-around;
+    padding-bottom: 50px;
 }
 .mal p{
     color: #6D698C;
     font-size: 13px;
+}
+.section2{
+    margin: auto;
+    max-width: 1240px;
+    background-color: #F5F4FF;
+    
+}
+
+.t{
+    text-align: center;
+}
+.insec{
+    display: flex;
+    align-items: center;    
+    gap: 40px;
+}
+.insec img{
+    width: 650px;
+    
+}
+.cc{
+    color: #2D2D2D;
+    font-size: 20px;
+    margin-bottom: 40px;
+}
+.rt{
+    display: flex;
+    gap: 25px;
+}
+.r{
+    width: 200px;
+    padding-top: 20px;
+    padding-bottom: 30px;
+    background-color: white;
+    border-radius: 15px;
+    margin-bottom: 50px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.r p{
+    color: #6D698C;
+    font-size: 14px;
 }

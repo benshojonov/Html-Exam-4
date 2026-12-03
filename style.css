@@ -313,3 +313,40 @@ span{
    display: flex;
    justify-content: center;
 }
+.section7{
+    margin: auto;
+    max-width: 1143px;
+    background-color: #F5F4FF;
+    padding: 20px 50px;
+    
+
+}
+.tor{
+    background-color: #EAE7FF;
+    padding: 20px 50px;
+    display: flex;
+    /* align-items: center; */
+    justify-content: space-around;
+    border-radius: 30px 30px 150px 30px;
+}
+.fv{
+    font-size: 36px;
+    color: #2D2D2D;
+    margin-top: 30px;
+}
+.qa{
+    font-size: 18px;
+    color: #2D2D2D;
+    margin-bottom: 40px;
+    margin-top: 30px;
+}
+.xz{
+    color: black;
+}
+.button7{
+    color: white;
+    background-color: #5B45FF;
+    padding: 15px 30px;
+    border-radius: 15px 35px 15px 35px;
+    border: none;
+}

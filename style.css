@@ -267,3 +267,49 @@ span{
     border: none;
     color: white;
 }
+.section6{
+    margin: auto;
+    max-width: 1200px;
+    background-color: #F5F4FF;
+    padding-left: 40px;
+    padding-top: 50px;
+}
+.iven{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 220px;
+   height: 250px;
+   padding: 30px;
+    background-color: white;
+    border-radius: 20px;
+    margin-top: 25px;
+}
+.iven p{
+    font-size: 15px;
+    color: #2D2D2D;
+}
+.obshiy{
+    display: flex;
+    gap: 20px;
+
+}
+.edc{
+    text-align: center;
+    font-size: 16px;
+    color: #6D698C;
+    margin-top: 35px;
+    margin-bottom: 35px;
+}
+.button6{
+    margin: auto;
+    max-width: 1200px;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 15px 35px 15px 35px;
+    background-color: #EF584E;
+    color: white;
+   display: flex;
+   justify-content: center;
+}

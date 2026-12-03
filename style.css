@@ -406,3 +406,21 @@ span{
     border: none;
     color: black;
 }
+footer{
+    margin: auto;
+    max-width: 1200px;
+    display: flex;
+    justify-content: space-around;
+    background-color: #6D698C;
+    padding: 20px;
+    align-items: center;
+}
+.fol{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.fol p{
+    font-size: 15px;
+    color: #ABA8C5;
+}

@@ -180,3 +180,43 @@ header{
     color: #6D698C;
     text-align: center;
 }
+.section4{
+    margin: auto;
+    max-width: 1200px;
+    padding-left: 40px;
+    background-color: #F5F4FF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.book{
+    display: flex;
+    gap: 30px;
+}
+.pol{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.pol h4{
+font-size: 14px;
+color: #2D2D2D;
+}
+.ik{
+    font-size: 29px;
+    color: #2D2D2D;
+    margin-bottom: 16px;
+}
+.src{
+    width: 650px;
+}
+.gtr{
+    font-size: 17px;
+    color: #2D2D2D;
+    margin-bottom: 30px;
+}
+.gtr1{
+     font-size: 17px;
+    color: #2D2D2D;
+    margin-top: 50px;
+}
